@@ -1,0 +1,11 @@
+{
+  "entityName": "Caterpillar Inc.",
+  "max": {
+    "val": 1234567,
+    "fy": "2021"
+  },
+  "min": {
+    "val": 765432,
+    "fy": "2021"
+  }
+}
